@@ -1,0 +1,6 @@
+{
+    "input-email":".email",
+    "input-password":".password",
+    "button-logIn":".button-1.login-button",
+    "message-error":".message-error"
+}

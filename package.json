@@ -1,0 +1,26 @@
+{
+  "name": "cypress_project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "@badeball/cypress-cucumber-preprocessor": {
+    "stepDefinitions": "cypress/support/step_definitions/**/*.{js, ts}"
+  },
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^24.0.0",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.8",
+    "@cucumber/messages": "^31.1.0",
+    "cypress": "^15.8.1",
+    "esbuild": "^0.27.2"
+  },
+  "dependencies": {
+    "mysql2": "^3.16.0",
+    "sqlite3": "^5.1.7"
+  }
+}

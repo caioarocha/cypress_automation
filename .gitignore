@@ -1,0 +1,6 @@
+node_modules
+meubanco.db
+cypress/screenshots
+cypress/videos
+querys/
+cypress.env.json
